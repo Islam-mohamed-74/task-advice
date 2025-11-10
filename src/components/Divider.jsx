@@ -6,7 +6,7 @@ export default function Divider() {
       {/* Mobile Divider */}
 
       <img
-        src="/public/images/pattern-divider-mobile.svg"
+        src="/images/pattern-divider-mobile.svg"
         alt=""
         className="divider-mobile"
       />
@@ -14,7 +14,7 @@ export default function Divider() {
       {/* Desktop Divider */}
 
       <img
-        src="/public/images/pattern-divider-desktop.svg"
+        src="/images/pattern-divider-desktop.svg"
         alt=""
         className="divider-desktop"
       />
