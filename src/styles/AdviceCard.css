@@ -1,0 +1,82 @@
+.advice-card-wrapper {
+  max-width: 28rem;
+  width: 100%;
+  position: relative;
+}
+
+.advice-card {
+  background-color: var(--color-card-bg);
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  padding-bottom: 4rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.advice-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.advice-number {
+  color: var(--color-neon-green);
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.advice-text-container {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  min-height: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.advice-text {
+  color: var(--color-text-light);
+  font-size: 1.5rem;
+  line-height: 1.4;
+  font-weight: 800;
+}
+
+.advice-error {
+  color: var(--color-error);
+  font-size: 1rem;
+}
+
+/* Tablet and Desktop */
+@media (min-width: 640px) {
+  .advice-card-wrapper {
+    max-width: 32rem;
+  }
+
+  .advice-card {
+    border-radius: 1.8rem;
+    padding: 3rem;
+    padding-bottom: 5rem;
+  }
+
+  .advice-header {
+    margin-bottom: 2rem;
+  }
+
+  .advice-number {
+    font-size: 0.875rem;
+    letter-spacing: 0.4em;
+  }
+
+  .advice-text-container {
+    margin-bottom: 2rem;
+    min-height: 6.25rem;
+  }
+
+  .advice-text {
+    font-size: 1.75rem;
+  }
+
+  .advice-error {
+    font-size: 1.125rem;
+  }
+}

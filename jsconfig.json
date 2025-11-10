@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "module": "esnext",
+    "target": "es2020",
+    "jsx": "react",
+    "moduleResolution": "node",
+    "allowSyntheticDefaultImports": true,
+    "baseUrl": ".", // هذا يحدد أن جذر المشروع هو النقطة "."
+    "paths": {
+      // هنا يمكنك إضافة اختصارات للمسارات (Path Aliases)
+      // مثال: يسمح لك باستخدام: import Button from '@/components/Button'
+      // بدلاً من: import Button from '../../components/Button'
+      "@/components/*": ["src/components/*"]
+    }
+  },
+  "include": [
+    "src/**/*" // تضمين جميع الملفات داخل مجلد src
+  ],
+  "exclude": ["node_modules"]
+}

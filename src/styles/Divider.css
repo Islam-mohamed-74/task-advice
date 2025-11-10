@@ -1,0 +1,24 @@
+.divider-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0;
+}
+
+.divider-mobile {
+  display: block;
+}
+
+.divider-desktop {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .divider-mobile {
+    display: none;
+  }
+
+  .divider-desktop {
+    display: block;
+  }
+}

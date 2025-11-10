@@ -1,0 +1,29 @@
+.dice-button {
+  position: absolute;
+  bottom: -2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  background-color: var(--color-neon-green);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dice-button:hover:not(:disabled) {
+  box-shadow: 0 0 40px rgba(82, 255, 168, 0.8);
+}
+
+.dice-button:active:not(:disabled) {
+  transform: translateX(-50%) scale(0.95);
+}
+
+.dice-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
